@@ -1,4 +1,4 @@
-🚗 Used-Car Marketplace Dashboard
+**🚗 Used-Car Marketplace Dashboard**
 
 An interactive desktop dashboard for exploring, analyzing, and visualizing used car datasets. Built with Python, Tkinter,
 ttkbootstrap, and Matplotlib. Perfect for car enthusiasts, data analysts, and anyone who wants insights into the used-car market!
